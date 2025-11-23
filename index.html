@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Axsree Clothing Brand</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Axsree</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <button class="cart-btn" id="cartBtn">🛒</button>
+    </nav>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Style with Axsree</h1>
+            <p>New arrivals dropping. Unleash your urban chic.</p>
+            <a href="#" class="shop-btn">Shop Now</a>
+        </div>
+    </header>
+    <section class="products">
+        <h2>Featured Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=600&q=80" alt="Jacket">
+                <h3>Urban Jacket</h3>
+                <p>$69.99</p>
+                <button onclick="addToCart('Urban Jacket')">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1513866018398-6b7bbe8ef7c3?w=600&q=80" alt="T-shirt">
+                <h3>Graphic Tee</h3>
+                <p>$29.99</p>
+                <button onclick="addToCart('Graphic Tee')">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&q=80" alt="Sneakers">
+                <h3>Minimal Sneakers</h3>
+                <p>$89.99</p>
+                <button onclick="addToCart('Minimal Sneakers')">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 Axsree Clothing Brand. All rights reserved.</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
